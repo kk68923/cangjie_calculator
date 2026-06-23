@@ -1,0 +1,13 @@
+# 仓颉移植项目 - 简易表达式计算器
+# 构建输出
+target/
+# IDE配置
+.vscode/
+.cache/
+# 系统文件
+Thumbs.db
+.DS_Store
+*.swp
+*~
+# 日志
+*.log
